@@ -1,0 +1,311 @@
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ font-family:'Lato',sans-serif;
+ background:#fdf6ec;
+ color:#2b2118;
+}
+
+header{
+ background:linear-gradient(to right,#1f0d01,#7b4b2a);
+ text-align:center;
+ padding:35px 10px;
+}
+
+.site-title{
+ font-family:'Playfair Display',serif;
+ font-size:48px;
+ color:#ffd36b;
+ letter-spacing:3px;
+}
+
+.tagline{
+ font-size:14px;
+ color:#d8c3a5;
+ margin-top:6px;
+}
+
+nav{
+ background:#c0622f;
+ text-align:center;
+ padding:12px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:0 12px;
+ font-size:14px;
+ padding:6px 12px;
+ border-radius:4px;
+}
+
+nav a:hover{
+ background:rgba(255,255,255,0.2);
+}
+
+.intro{
+ text-align:center;
+ max-width:800px;
+ margin:40px auto;
+ padding:0 20px;
+}
+
+.intro-label{
+ font-size:12px;
+ color:#c0622f;
+ letter-spacing:3px;
+ margin-bottom:5px;
+}
+
+.intro h2{
+ font-family:'Playfair Display',serif;
+ font-size:34px;
+ margin-bottom:10px;
+}
+
+.intro h2 span{
+ color:#c0622f;
+}
+
+.divider{
+ width:60px;
+ height:3px;
+ background:#c0622f;
+ margin:15px auto;
+}
+
+.intro p{
+ font-size:16px;
+ line-height:1.7;
+ color:#5a4030;
+}
+
+.recipes-section{
+ max-width:1000px;
+ margin:auto;
+ padding:20px;
+}
+
+.section-heading{
+ text-align:center;
+ font-size:28px;
+ font-family:'Playfair Display',serif;
+ margin-bottom:25px;
+}
+
+.recipes{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:25px;
+}
+
+.card{
+ width:270px;
+ border:1px solid #ddd;
+ border-radius:10px;
+ overflow:hidden;
+ background:white;
+ transition:transform 0.2s,box-shadow 0.2s;
+}
+
+.card:hover{
+ transform:translateY(-4px);
+ box-shadow:0 8px 18px rgba(0,0,0,0.1);
+}
+
+.card img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+}
+
+.card-body{
+ text-align:center;
+ padding:15px;
+}
+
+.card-body h3{
+ font-family:'Playfair Display',serif;
+ margin-bottom:10px;
+}
+
+.card-body a{
+ text-decoration:none;
+ background:#c0622f;
+ color:white;
+ padding:7px 16px;
+ border-radius:4px;
+ font-size:13px;
+}
+
+.card-body a:hover{
+ background:#9b4a1e;
+}
+
+
+.recipe-hero{
+ max-width:850px;
+ margin:30px auto;
+ padding:0 20px;
+}
+
+.recipe-hero img{
+ width:100%;
+ border-radius:10px;
+}
+
+
+
+.recipe-intro{
+ text-align:center;
+ max-width:800px;
+ margin:30px auto;
+ padding:0 20px;
+}
+
+.recipe-intro h2{
+ font-family:'Playfair Display',serif;
+ font-size:36px;
+}
+
+.recipe-intro h2 span{
+ color:#c0622f;
+}
+
+.recipe-intro p{
+ margin-top:10px;
+ line-height:1.7;
+ color:#5a4030;
+}
+
+
+.recipe-meta{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:15px;
+ margin:30px auto;
+}
+
+.meta-box{
+ border:1px solid #ddd;
+ padding:12px 18px;
+ border-radius:8px;
+ text-align:center;
+ background:white;
+}
+
+.meta-icon{
+ font-size:18px;
+}
+
+.meta-label{
+ font-size:11px;
+ color:#a08060;
+}
+
+.meta-value{
+ font-weight:bold;
+}
+
+
+
+.recipe-body{
+ display:flex;
+ gap:25px;
+ max-width:850px;
+ margin:auto;
+ padding:0 20px;
+}
+
+.ingredients-box{
+ width:250px;
+ border:1px solid #ddd;
+ border-radius:10px;
+ padding:15px;
+ background:white;
+}
+
+.ingredients-list{
+ list-style:none;
+}
+
+.ingredients-list li{
+ padding:6px 0;
+ border-bottom:1px solid #eee;
+}
+
+.instructions-box{
+ flex:1;
+}
+
+.instructions-list{
+ padding-left:20px;
+}
+
+.instructions-list li{
+ margin-bottom:12px;
+ line-height:1.6;
+}
+
+footer{
+ background:#2b2118;
+ color:#9b8070;
+ text-align:center;
+ padding:20px;
+ margin-top:40px;
+}
+
+footer span{
+ color:#f5c842;
+}
+.recipes-section:hover ~ *:not(footer) {
+ filter: blur(3px);
+}
+
+.recipes:hover .card {
+ filter: blur(3px);
+ transform: scale(0.95);
+ transition: all 0.3s;
+}
+
+
+.recipes .card:hover {
+ filter: blur(0);
+ transform: scale(1.1);
+ z-index: 10;
+ box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+html,body{
+ height:100%;
+}
+
+body{
+ display:flex;
+ flex-direction:column;
+}
+
+.recipes-section{
+ flex:1;
+}
+
+body{
+ animation:pagePop 0.6s ease;
+}
+
+
+.card{
+ transition:transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover{
+ transform:scale(1.05);
+ box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}

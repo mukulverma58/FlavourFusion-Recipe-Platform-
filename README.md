@@ -1,0 +1,1 @@
+FlavourFusion is a responsive food recipe website built using HTML, CSS, and JavaScript. It features a curated collection of delicious recipes, including Pizza, Pasta, Burger, Cake, and Salad. Each recipe provides ingredients and step-by-step cooking instructions in a clean, user-friendly interface.
